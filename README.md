@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./docs/media/sensor-pipeline.webp" width="100%" alt="镜头、彩色滤光阵列和 FPGA 依次排开，右侧用同一片叶子示意从像素采样到图像锐化的过程。">
+</p>
+
 # OV6946 FPGA Image Preprocessing Pipeline
 
 基于 Artix-7 的图像预处理加速工程：采集 OV6946 相机链路的 RAW8 数据，完成 Bayer 转 RGB、双线性插值、DDR3 帧缓存、双边滤波与拉普拉斯锐化，通过 HDMI 显示，并接入 RGB565 UDP 发送链路。
